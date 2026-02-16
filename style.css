@@ -1,0 +1,337 @@
+/*
+Theme Name: Understrap Child - Association Sportive
+Theme URI: https://github.com/sygatechnology/understrap-boosted-sport-board
+Description: Thème enfant d'Understrap pour Association Sportive avec Orange Boosted
+Author: Syga Technology
+Author URI: https://syga-technology.com/
+Template: understrap
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: understrap-boosted-sport-board
+*/
+
+/* ==========================================================================
+   Orange Boosted - Variables et couleurs
+   ========================================================================== */
+
+:root {
+    --orange: #ff7900;
+    --dark-orange: #cd6600;
+    --black: #000;
+    --white: #fff;
+    --grey-100: #f6f6f6;
+    --grey-200: #ccc;
+    --grey-500: #666;
+    --grey-900: #333;
+}
+
+/* ==========================================================================
+   Typographie Orange
+   ========================================================================== */
+
+body {
+    font-family: HelvNeue, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--black);
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: HelvNeue, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--black);
+}
+
+/* ==========================================================================
+   Couleurs Orange
+   ========================================================================== */
+
+.bg-primary {
+    background-color: var(--orange) !important;
+}
+
+.text-primary {
+    color: var(--orange) !important;
+}
+
+.btn-primary {
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: var(--white);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--dark-orange);
+    border-color: var(--dark-orange);
+}
+
+.btn-outline-primary {
+    color: var(--orange);
+    border-color: var(--orange);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: var(--white);
+}
+
+a {
+    color: var(--orange);
+}
+
+a:hover {
+    color: var(--dark-orange);
+}
+
+/* ==========================================================================
+   Header personnalisé
+   ========================================================================== */
+
+.site-header {
+    background-color: var(--black);
+    padding: 1rem 0;
+}
+
+.site-logo img {
+    max-height: 60px;
+}
+
+.main-navigation {
+    background-color: var(--black);
+}
+
+.main-navigation .navbar-nav .nav-link {
+    color: var(--white);
+    font-weight: 500;
+    padding: 0.75rem 1rem;
+}
+
+.main-navigation .navbar-nav .nav-link:hover {
+    color: var(--orange);
+}
+
+.main-navigation .navbar-nav .nav-link.active {
+    color: var(--orange);
+}
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+
+.hero-section {
+    background: linear-gradient(135deg, var(--black) 0%, var(--grey-900) 100%);
+    color: var(--white);
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.hero-section h1 {
+    color: var(--white);
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.hero-section p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.hero-section .btn {
+    font-size: 1.125rem;
+    padding: 0.75rem 2rem;
+}
+
+/* ==========================================================================
+   Shortcodes - Disciplines Grid
+   ========================================================================== */
+
+.sygasb-disciplines-grid .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--grey-200);
+}
+
+.sygasb-disciplines-grid .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.sygasb-disciplines-grid .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.sygasb-disciplines-grid .card-title {
+    color: var(--black);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   Shortcodes - Événements
+   ========================================================================== */
+
+.sygasb-upcoming-events .card {
+    border-left: 4px solid var(--orange);
+}
+
+.sygasb-events-calendar .list-group-item {
+    border-left: 3px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.sygasb-events-calendar .list-group-item:hover {
+    border-left-color: var(--orange);
+}
+
+/* ==========================================================================
+   Shortcodes - Stats
+   ========================================================================== */
+
+.sygasb-stats .card {
+    border: none;
+}
+
+.sygasb-stats .display-3 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+.sygasb-stats .bg-primary {
+    background-color: var(--orange) !important;
+}
+
+.sygasb-stats .bg-success {
+    background-color: #32c832 !important;
+}
+
+.sygasb-stats .bg-info {
+    background-color: #527edb !important;
+}
+
+/* ==========================================================================
+   Formulaires
+   ========================================================================== */
+
+.form-control:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 0.2rem rgba(255, 121, 0, 0.25);
+}
+
+.form-check-input:checked {
+    background-color: var(--orange);
+    border-color: var(--orange);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.site-footer {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 3rem 0 1rem;
+}
+
+.site-footer h3 {
+    color: var(--white);
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.site-footer a {
+    color: var(--grey-200);
+}
+
+.site-footer a:hover {
+    color: var(--orange);
+}
+
+.site-footer .footer-bottom {
+    border-top: 1px solid var(--grey-500);
+    margin-top: 2rem;
+    padding-top: 1rem;
+    text-align: center;
+}
+
+/* ==========================================================================
+   Utilitaires
+   ========================================================================== */
+
+.section-padding {
+    padding: 4rem 0;
+}
+
+.bg-light-grey {
+    background-color: var(--grey-100);
+}
+
+.border-orange {
+    border-color: var(--orange) !important;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section p {
+        font-size: 1rem;
+    }
+    
+    .sygasb-stats .display-3 {
+        font-size: 2.5rem;
+    }
+}
+
+/* ==========================================================================
+   Badges et labels
+   ========================================================================== */
+
+.badge {
+    font-weight: 600;
+    padding: 0.5em 0.75em;
+}
+
+.badge.bg-primary {
+    background-color: var(--orange) !important;
+}
+
+/* ==========================================================================
+   Cards personnalisées
+   ========================================================================== */
+
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================================================
+   Navigation breadcrumb
+   ========================================================================== */
+
+.breadcrumb {
+    background-color: transparent;
+    padding: 1rem 0;
+}
+
+.breadcrumb-item.active {
+    color: var(--grey-500);
+}
+
+.breadcrumb-item a {
+    color: var(--orange);
+}
